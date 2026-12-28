@@ -29,16 +29,59 @@ npx skills add janvier-s/skills --skill crop-collage -g -a claude-code -a codex
 
 For manual installation, copy a complete folder from [skills](skills) into your agent’s skills directory. Keep SKILL.md and its sibling folders together. Restart the agent if needed.
 
-## Try it
+## Usage examples
 
-- “Use agent-md-condense to draft a shorter AGENTS.md and check every exception.”
-- “Use orca-debloat to measure overhead. Show the plan before changing anything.”
-- “Use pattern to recommend a workflow for reviewing a long manuscript.”
-- “Use handoff to continue this task in a fresh Orca session.”
-- “Use issue to see whether anyone has reported this crash. Only search.”
-- “Use issue-orca to file this bug if there is no matching report.”
-- “Use crop-collage to show every occurrence of ‘prayer’ on these scans.”
-- “Use translate-images to make a French version of these slides, retaining the illustrations.”
+Copy a prompt into your agent after installation. Replace the sample paths and tasks with your own.
+
+### agent-md-condense
+
+```text
+Use agent-md-condense to shorten AGENTS.md. Show the draft and flag any rules that changed meaning.
+```
+
+### orca-debloat
+
+```text
+Use orca-debloat to measure how much context my Orca setup uses at startup. Suggest three changes and wait for approval.
+```
+
+### pattern
+
+```text
+Use pattern to recommend a workflow for checking 200 citations. Explain how to handle uncertain matches.
+```
+
+### handoff
+
+```text
+Use handoff to continue this debugging session in a fresh Orca session. Start with the failing login test.
+```
+
+### issue
+
+```text
+Use issue to search open and closed issues for crashes when exporting a PDF. Only report matches.
+```
+
+### issue-orca
+
+```text
+Use issue-orca to check whether Orca losing pinned tabs after restart is already reported. If not, file a bug with my attached steps.
+```
+
+### crop-collage
+
+```text
+Use crop-collage to find “prayer” in the English scans in ./scans and show the matches on numbered sheets.
+```
+
+### translate-images
+
+```text
+Use translate-images to translate the posters in ./originals into French. Keep the artwork and save the PNGs in ./French.
+```
+
+## Setup and privacy
 
 The image scripts support [uv](https://docs.astral.sh/uv/) for automatic Python dependency setup. Install [Tesseract](https://tesseract-ocr.github.io/tessdoc/Installation.html) separately with the source language pack. OCR and rendering run locally. Your agent may send text or image previews to its model provider.
 
