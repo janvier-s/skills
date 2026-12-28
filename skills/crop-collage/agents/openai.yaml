@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crop Collage"
+  short_description: "Review targeted image crops in compact numbered sheets"
+  default_prompt: "Use $crop-collage to inspect only the unresolved regions and report findings by tile ID."

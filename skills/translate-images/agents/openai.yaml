@@ -1,0 +1,4 @@
+interface:
+  display_name: "Translate Images"
+  short_description: "Translate text in images and carousels with local OCR"
+  default_prompt: "Use $translate-images to translate the text in my images and produce reviewed PNGs."
