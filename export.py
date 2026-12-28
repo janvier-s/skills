@@ -7,6 +7,7 @@ output = Path(__file__).resolve().parent / "skills"
 files = {
     "agent-md-condense": ["agents/openai.yaml"],
     "orca-debloat": ["agents/openai.yaml"],
+    "state-machine-audit": [],
     "pattern": ["references/catalog.md"],
     "handoff": ["agents/openai.yaml"],
     "issue": [],
