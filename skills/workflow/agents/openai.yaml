@@ -1,0 +1,3 @@
+interface:
+  display_name: "Workflow"
+  short_description: "Pick a multi-step workflow, each step with its own pattern"

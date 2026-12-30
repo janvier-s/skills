@@ -18,6 +18,28 @@ Plus supplemental patterns from Antonio Gullí (*Agentic Design Patterns*), [Age
 - **Human reflection ≠ permission to act:** Feedback improves a proposal; explicit approval authorizes a specific action.
 - **Conversation mode ≠ runtime mode:** Never claim simulated roles are independent agents, parallel execution, or external checks.
 
+## Worked examples
+
+A pattern names a way to organize work. A workflow spells out what to do for a particular input and how to judge the result. The numerical limits in this catalog are examples. Set limits to suit the task and honor explicit budgets.
+
+### Fix a failing check
+
+Use `evaluator-optimizer` if the failure is reproducible. Capture the failing command and symptom. Make one focused change and rerun the same check. If it passes, run the relevant regression tests and inspect the diff for weakened assertions. If it fails, use the new evidence to choose the next change. For a small fix, try up to three distinct changes. Stop sooner if the failure cannot be reproduced or there is no new lead. Return the before and after results or the remaining failure and next diagnostic.
+
+### Verify citations against scans
+
+Use `retrieval-augmented-generation` with a reconciliation step. Preserve input IDs. Test a small sample to confirm the edition and page numbering, then match each citation to a scan location. Use OCR to find candidates and check the image for the actual wording. Mark missing or ambiguous matches separately. Return one row per ID with the verdict and evidence. Check for duplicate or omitted IDs. Split batches only if they can use the same matching rules.
+
+### Investigate a bug without editing
+
+Use `single-agent` for one read-only investigation. Trace one reported symptom to a specific code path. Test the leading explanation against a counterexample. Return the evidence, what remains uncertain and the smallest check that could settle it. Leave fixes for a separate request.
+
+### Passing work to another agent
+
+For “launch that investigation in Neon”, send the symptom, relevant files, known observations, read-only constraint and expected findings. Keep the delivery receipt distinct from the investigation result. When a result is requested, check the evidence against the original symptom and flag any missing work.
+
+Further reading covers [what context to transfer](https://www.aipatternbook.com/handoff), [lost delegations](https://www.agentpatternscatalog.org/patterns/ghost-delegation/), [a CI repair workflow](https://www.augmentcode.com/workflows/devops/ci-build-failure-autofix) and [validation and stop rules](https://loopengineering.app/).
+
 ## Foundations (3)
 
 Start with the simplest useful system.

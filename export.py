@@ -9,6 +9,7 @@ files = {
     "orca-debloat": ["agents/openai.yaml"],
     "state-machine-audit": [],
     "pattern": ["references/catalog.md"],
+    "workflow": ["agents/openai.yaml", "references/workflows.md"],
     "handoff": ["agents/openai.yaml"],
     "issue": [],
     "issue-orca": [],

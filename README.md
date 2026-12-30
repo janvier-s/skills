@@ -1,12 +1,13 @@
 # Agent skills
 
-Nine independent skills for agent workflows, code audits, GitHub issues and visual review. Install only the ones you need.
+Ten independent skills for agent workflows, code audits, GitHub issues and visual review. Install only the ones you need.
 
 | Skill | What it does | Requirements |
 | --- | --- | --- |
 | [agent-md-condense](skills/agent-md-condense/SKILL.md) | Shorten agent instructions and check that constraints and exceptions survive. | Independent reviewer for the final comparison |
 | [orca-debloat](skills/orca-debloat/SKILL.md) | Measure context overhead and propose reversible changes for approval. | Orca or a local agent setup |
-| [pattern](skills/pattern/SKILL.md) | Choose a workflow from a [catalog of agent patterns](skills/pattern/references/catalog.md) and explain trade-offs. | No extra tools |
+| [pattern](skills/pattern/SKILL.md) | Choose an agent pattern from a [catalog](skills/pattern/references/catalog.md), draft a brief, run it, or launch it in another agent. | Optional Orca for launching |
+| [workflow](skills/workflow/SKILL.md) | Pick a named multi-step route from a [catalog of 30 workflows](skills/workflow/references/workflows.md), where each step uses its own pattern. | Optional `pattern` skill and Orca for launching |
 | [state-machine-audit](skills/state-machine-audit/SKILL.md) | Map an app's state machines, confirm bugs and races, and fix them test-first. | A project you can run and test |
 | [handoff](skills/handoff/SKILL.md) | Write a continuation brief and start a fresh session on request. | Orca for session launch |
 | [issue](skills/issue/SKILL.md) | Search open and closed issues in the current repository and file a new one when requested. | Authenticated GitHub CLI |
@@ -49,7 +50,13 @@ Use orca-debloat to measure how much context my Orca setup uses at startup. Sugg
 ### pattern
 
 ```text
-Use pattern to recommend a workflow for checking 200 citations. Explain how to handle uncertain matches.
+Use pattern to recommend an agent pattern for checking 200 citations. Explain how to handle uncertain matches.
+```
+
+### workflow
+
+```text
+Use workflow to pick a multi-step plan for fixing a flaky checkout test, with a pattern and check for each step.
 ```
 
 ### state-machine-audit
